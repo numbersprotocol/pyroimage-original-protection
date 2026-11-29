@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-28T03:29:54.974Z",
+  "generated_at": "2026-11-29T03:32:47.476Z",
   "report_count": 0,
   "source": "runPatrol.js artifacts",
-  "monitoring_run_id": "ttd-patrol-20261128T032339Z",
+  "monitoring_run_id": "ttd-patrol-20261129T032519Z",
   "empty_state": {
     "reason": "latest_patrol_created_no_alerts",
-    "run_id": "ttd-patrol-20261128T032339Z",
+    "run_id": "ttd-patrol-20261129T032519Z",
     "adapter_id": "visionWebDetection+namedChannelCrawler",
-    "completed_at": "2026-11-28T03:29:54.789Z"
+    "completed_at": "2026-11-29T03:32:47.285Z"
   },
   "reports": []
 }
