@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T03:33:48.072Z",
+  "generated_at": "2026-12-01T03:40:21.729Z",
   "artifact": "originradar-pages-freshness",
   "patrol": {
-    "run_id": "ttd-patrol-20261130T032753Z",
-    "generated_at": "2026-11-30T03:33:43.521Z",
+    "run_id": "ttd-patrol-20261201T033339Z",
+    "generated_at": "2026-12-01T03:40:17.516Z",
     "status": "completed_with_candidate_errors",
     "adapter_id": "visionWebDetection+namedChannelCrawler",
     "adapter_mode": "vision_web_detection_plus_public_channel_crawl",
@@ -18,7 +18,7 @@
     "validation_pass": true
   },
   "source": {
-    "sha": "b99b5b9764cd3cb46ed63868117e6962b899e6b4",
+    "sha": "eb5483218bfacd43463b2d0b98fd2dc3bc674d35",
     "ref": "refs/heads/main",
     "ref_name": "main",
     "event_name": "schedule",
@@ -30,16 +30,16 @@
     "enabled": true,
     "expected_environment": "github-pages",
     "page_url": "https://upgraded-adventure-r2go1ky.pages.github.io/",
-    "workflow_run_id": "46347109464",
+    "workflow_run_id": "46569266983",
     "workflow_run_attempt": "1",
-    "workflow_run_url": "https://github.com/numbersprotocol/pyroimage-original-protection/actions/runs/46347109464",
+    "workflow_run_url": "https://github.com/numbersprotocol/pyroimage-original-protection/actions/runs/46569266983",
     "note": "The Pages artifact is uploaded from the same dist directory validated by this file."
   },
   "parity": {
     "public_monitoring_run_path": "public/ttd-mvp/monitoring-run.json",
     "dist_monitoring_run_path": "dist/ttd-mvp/monitoring-run.json",
-    "public_monitoring_run_sha256": "326c40ce6abb8d6888afa8bac1ad70d3c251090e62b7a48d468e3e2f3911f417",
-    "dist_monitoring_run_sha256": "326c40ce6abb8d6888afa8bac1ad70d3c251090e62b7a48d468e3e2f3911f417",
+    "public_monitoring_run_sha256": "886b89d2359469ea5d29df3c9a973b494e8295e3a83a7699bfbe97ea8588e481",
+    "dist_monitoring_run_sha256": "886b89d2359469ea5d29df3c9a973b494e8295e3a83a7699bfbe97ea8588e481",
     "monitoring_run_hash_match": true,
     "monitoring_run_id_match": true,
     "monitoring_generated_at_match": true,
