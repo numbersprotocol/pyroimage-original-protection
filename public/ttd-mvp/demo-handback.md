@@ -1,6 +1,6 @@
 # PyroImage 原創影像主動防護 QA 與 PM Handback
 
-Generated at: 2026-12-01T03:40:18.098Z
+Generated at: 2026-12-02T03:37:23.902Z
 
 ## Demo Target
 
