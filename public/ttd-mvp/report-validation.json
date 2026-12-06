@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:29:44.668Z",
+  "generated_at": "2026-12-06T03:30:12.260Z",
   "phase": "Phase 3: Scheduler + evidence hardening",
   "expected": {
     "report_count_source": "alerts.json",
@@ -35,7 +35,7 @@
   "actual": {
     "report_count": 0,
     "alert_count": 0,
-    "monitoring_run_id": "ttd-patrol-20261205T032350Z",
+    "monitoring_run_id": "ttd-patrol-20261206T032446Z",
     "adapter_id": "visionWebDetection+namedChannelCrawler",
     "candidates_attempted": 382,
     "alerts_created": 0,
